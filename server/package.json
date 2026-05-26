@@ -1,0 +1,19 @@
+{
+  "name": "asr-alelm-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "mongoose": "^9.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  }
+}
