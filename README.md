@@ -14,6 +14,8 @@
 - انسخ `server/.env.example` إلى `server/.env`
 - حدّث `MONGODB_URI` بالقيمة المناسبة
 - منفذ الـ API الافتراضي لهذا المشروع هو `5001`
+- إذا رفعت الواجهة منفصلة عن الخادم، انسخ `client/.env.example` إلى `client/.env` وضع:
+  - `VITE_API_URL=https://your-api-domain.com`
 
 ### 1) تثبيت الحزم
 ```bash
@@ -42,6 +44,8 @@ npm start
   - `MONGODB_URI`
   - `PORT` اختياري
   - `CLIENT_URL` اختياري
+- متغير الواجهة عند النشر المنفصل:
+  - `VITE_API_URL`
 
 ## تشغيل السيرفر فقط
 ```bash
