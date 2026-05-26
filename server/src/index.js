@@ -314,7 +314,7 @@ app.delete('/api/:collection/:id', async (req, res) => {
 
 app.use(express.static(clientDistPath))
 
-app.get('*', (req, res, next) => {
+app.get(/^(?!\/api\/).*/, (req, res, next) => {
   if (req.path.startsWith('/api/')) {
     return next()
   }
